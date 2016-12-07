@@ -1,1 +1,1 @@
-Welcome to the WORDSENSEI wiki!
+Welcome to the wordSENSEI wiki!
