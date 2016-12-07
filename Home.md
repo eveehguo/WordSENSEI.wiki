@@ -1,1 +1,1 @@
-Welcome to the BADSENSEI wiki!
+Welcome to the WORDSENSEI wiki!
